@@ -1,9 +1,9 @@
 /* Asta Demonio — negro AMOLED, detalles en rojo, imagen de fondo.
    En Android, Spicetify/Morphe lee este archivo y descarga la imagen
-   nombrada en el background de .Root (assets/asta-background.jpg, ruta relativa al repo). */
+   nombrada en el background de .Root (asta_background.jpg, ruta relativa al repo). */
 
 .Root {
-    background-image: url("assets/asta-background.jpg");
+    background-image: url("asta_background.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
