@@ -19,6 +19,9 @@
       "red",
       "dark"
     ],
-    "usercss": "user.css"
+    "usercss": "user.css",
+    "include": [
+      "theme.js"
+    ]
   }
 ]
