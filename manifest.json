@@ -1,0 +1,24 @@
+[
+  {
+    "authors": [
+      {
+        "name": "César",
+        "url": "https://github.com/c31zgz"
+      }
+    ],
+    "description": "Tema anime negro AMOLED con detalles en rojo e imagen de fondo de Asta (Black Clover). UI moderna y oscura.",
+    "name": "Asta Demonio",
+    "preview": "preview.jpg",
+    "readme": "README.md",
+    "schemes": "color.ini",
+    "tags": [
+      "anime",
+      "black-clover",
+      "asta",
+      "amoled",
+      "red",
+      "dark"
+    ],
+    "usercss": "user.css"
+  }
+]
